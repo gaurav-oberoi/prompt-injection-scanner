@@ -1,0 +1,9 @@
+[project]
+name = "prompt-injection-scanner"
+version = "1.0.0"
+description = "Heuristic prompt-injection / jailbreak detector with an optional LLM judge"
+requires-python = ">=3.10"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
